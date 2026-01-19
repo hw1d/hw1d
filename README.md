@@ -10,7 +10,7 @@
 
 ###
 
-<p align="center">focused on my own projects.<br>i love console based projects.</p>
+<p align="center">i love console based projects.<br>#2016</p>
 
 ###
 
